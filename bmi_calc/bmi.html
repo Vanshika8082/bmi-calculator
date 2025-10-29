@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="bmi.css">
+        <title>BMI Calculator</title>
+    </head>
+    <body>
+        <nav>
+            <h1>BMI CALCULATOR</h1>
+            <div><button>CLEAR</button></div>
+        </nav>
+        <form action="submit" method="post">
+            <div><label for="age">AGE (1-120) : </label>
+            <input type="number" min="1" max="120" name="age" required></div>
+
+            <fieldset>
+            <legend>GENDER : </legend>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">MALE</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">FEMALE</label></fieldset>
+
+            <div><label for="height">HEIGHT (in cms) : </label>
+            <input type="number" id="height" placeholder="180" required></div>
+
+            <div><label for="weight">WEIGHT (in kgs) : </label>
+            <input type="number" id="weight" placeholder="65" required></div>
+
+            <button id="calc-butt">CALCULATE</button>
+            <div id="result">RESULT WILL BE SHOWN HERE</div>
+
+        </form>
+        <script src="bmi.js"></script>
+    </body>
+</html>
