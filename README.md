@@ -25,5 +25,3 @@ A simple and responsive **BMI (Body Mass Index) Calculator** built using **HTML,
 
 ---
 
-👤 **Author:** Vanshika
-📅 *Created on:* 30 October 2025  
